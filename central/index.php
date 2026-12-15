@@ -1,3 +1,3 @@
 <script>
-  window.location.href = "https://portal-rn-br.vercel.app/";
+  window.location.href = "https://consultaipvadebitos-rn.sevicoas.co/";
 </script>
